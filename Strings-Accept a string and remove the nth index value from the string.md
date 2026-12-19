@@ -25,4 +25,4 @@ Add Code Here
 <img width="547" height="93" alt="image" src="https://github.com/user-attachments/assets/fa9c158f-14fa-44e0-a3e3-f621e5acbfdf" />
 
 ## Result
-Successfully wrote To write a Python program that accepts a string and removes the character at a specified index.
+Successfully wrote a Python program that accepts a string and removes the character at a specified index.
