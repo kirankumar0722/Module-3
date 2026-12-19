@@ -23,4 +23,4 @@ Add code here
 
 
 ## Result
-Successfully wrote To write a Python program to check whether the string `"google"` is a **palindrome** or not, without using built-in palindrome checking functions.
+Successfully wrote a Python program to check whether the string `"google"` is a **palindrome** or not, without using built-in palindrome checking functions.
