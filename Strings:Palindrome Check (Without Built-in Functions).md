@@ -14,6 +14,7 @@ To write a Python program to check whether the string `"google"` is a **palindro
 ## 🧾 Program
 
 Add code here
+
 <img width="447" height="206" alt="Screenshot 2026-12-19 224417" src="https://github.com/user-attachments/assets/422ab3d4-cd76-49d5-bdf5-2e9e462ea43f" />
 
 
