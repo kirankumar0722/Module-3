@@ -20,4 +20,4 @@ Add code here
 
 
 ## Result
-Successfully wrote To write a Python program that checks if the element `'n'` and the element `8` exist within a given tuple.
+Successfully wrote a Python program that checks if the element `'n'` and the element `8` exist within a given tuple.
