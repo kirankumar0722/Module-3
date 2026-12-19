@@ -12,6 +12,12 @@ To write a Python program that checks if the element `'n'` and the element `8` e
 ## 🧾 Program
 Add code here
 
+<img width="447" height="152" alt="Screenshot 2026-12-19 224611" src="https://github.com/user-attachments/assets/54f2e8f6-26dd-4bcb-995c-4542e551158f" />
+
+
 ## Output
+<img width="392" height="190" alt="Screenshot 2026-12-19 224615" src="https://github.com/user-attachments/assets/1eaa80a5-174b-4759-a814-c414bd106dd2" />
+
 
 ## Result
+Successfully wrote To write a Python program that checks if the element `'n'` and the element `8` exist within a given tuple.
